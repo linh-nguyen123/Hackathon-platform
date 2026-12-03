@@ -1,0 +1,12 @@
+{
+  "name": "hackathon-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "HackMate — nền tảng tìm teammate cho hackathon và showcase project",
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev.ps1",
+    "db:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/mysql.ps1 start",
+    "db:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/mysql.ps1 stop",
+    "db:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/mysql.ps1 status"
+  }
+}

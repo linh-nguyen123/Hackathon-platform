@@ -29,6 +29,14 @@ client/dist/
 .DS_Store
 Thumbs.db
 
+# Local services & tool caches (không commit)
+.mysql/
+.composer/
+.npm-cache/
+.env.bak
+server/database/database.sqlite
+server/storage/*.key
+
 # MySQL Workbench
 *.mwb
 *.mwb.bak
