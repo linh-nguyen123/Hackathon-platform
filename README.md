@@ -51,12 +51,3 @@ client/    React SPA (Vite)
 docs/      Tài liệu thiết kế, ERD, API
 scripts/   Script dev (dev.ps1, mysql.ps1, init-db.sql)
 ```
-
-## Tiến độ
-
-- [x] Chốt tech stack
-- [x] Dựng khung Laravel + React/Vite + MySQL + Sanctum
-- [ ] ERD + migrations + seed
-- [ ] API auth + profile + tìm teammate + projects
-- [ ] UI client
-- [ ] Tài liệu API + demo
